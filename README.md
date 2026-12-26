@@ -51,7 +51,7 @@ my_rag_project/
 ### 1. Clone the repository
 
 ```
-git clone <your-repo-url>
+git clone aztecx/fca-consumer-duty-rag-api
 cd my_rag_project
 ```
 
